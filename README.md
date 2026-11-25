@@ -1,6 +1,6 @@
 # HP — 高精度运算库（High Precision）
 
-[![License](https://img.shields.io/badge/license-MIT-green)]()
+[![License](https://img.shields.io/badge/license-GLPv3-green)]()
 [![C++](https://img.shields.io/badge/C++-11%2B-orange)]()
 [![Dependency](https://img.shields.io/badge/dependencies-none-blue)]()
 
@@ -27,7 +27,7 @@ high-precision/
 ├── update.sh    # Linux / macOS 一键更新器
 ├── update.md    # 更新日志
 ├── .gitignore
-├── LICENSE      # MIT 开源许可证
+├── LICENSE      # GLPv3 开源许可证
 └── README.md
 ```
 
@@ -190,7 +190,7 @@ NTT 参数：模数 `NTT_MOD = 2013265921`，原根 `NTT_ROOT = 31`。
 
 ## 许可证
 
-本项目采用 **MIT 许可证** 开源，详见 `LICENSE`。
+本项目采用 **GLPv3 许可证** 开源，详见 `LICENSE`。
 
 ## 仓库地址
 
