@@ -86,3 +86,6 @@ and then that was about it.
 
 ### 2026.10.30 20:47
 push [HP text](https://gitee.com/High_P/hp-txet) to [HP](https://gitee.com/High_P/high-precision)
+
+### 2026.12.23 18:53
+come GPLv3.0 to LGPLv3.0
